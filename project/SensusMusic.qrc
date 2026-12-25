@@ -1,0 +1,6 @@
+<RCC>
+    <qresource prefix="/music">
+        <file alias="main.qml" compress="0">../qml/main.qml</file>
+        <file alias="LibraryTab.qml" compress="0">../qml/LibraryTab.qml</file>
+    </qresource>
+</RCC>
